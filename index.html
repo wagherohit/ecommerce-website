@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>E-commerce site</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  </head>
+  <body>
+
+
+    <nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <h1></h1>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#About">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#Product">Product</a>
+        </li>
+       <li class="nav-item">
+          <a class="nav-link" href="#Contact">Contact Us</a>
+        </li>
+       
+      </ul>
+        <button class="btn btn-outline-dark position-relative" data-bs-toggle="modal" data-bs-target="#cartModal">
+      🛒 Cart
+      <span class="badge bg-danger position-absolute top-0 start-100 translate-middle" id="cart-count">0</span>
+    </button>
+    </div>
+  </div>
+</nav>
+
+
+
+<!-- ******************************************************* -->
+
+<div class="container-fluid" id="home">
+    <div class="row">
+        <div class="col-md-6 mt-5">
+            <div class=" main mt-5">
+                <h2>Summer  <br>Collection</h2>
+                <p class="mt-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+                <button class="btn  mt-3">Shop it Now →</button>
+            </div>
+        </div>
+        <div class="col-md-6 text-center mt-5">
+            <img class="img-fluid" src="https://cdn.pixabay.com/photo/2025/05/19/13/33/girl-9609512_1280.jpg" width="400px" alt="">
+        </div>
+    </div>
+</div>
+<!-- ***************************************** -->
+
+<div class="container-fluid mt-5" id="About" >
+    <div class="row">
+        <div class="col-md-6 mt-5 " id="collection">
+          <div>
+             <img class="img-fluid " src="https://themewagon.github.io/ultras/images/collection-item1.jpg" width="687px" height="660px" alt="">  
+
+             <div class="overlay"></div>
+          <div class="collection-content">
+            <small class="text-uppercase">Casual Collection</small>
+            <h2 class="text-dark">Street  Wear.</h2>
+            <a href="#" class="shop-link">Shop Collection →</a>
+          </div>
+        </div>
+        </div>
+    <div class=" col-md-6 mt-5" > 
+        <div class="row">
+            <div class=" col-md-12 border-0">
+                <div class="">
+                    <img class="img-fluid" src="https://themewagon.github.io/ultras/images/collection-item2.jpg" width="687px" height="320px" alt="">
+                      <div class="text-center">
+                    
+                        <a href="#" class="shop-link">Shop Collection →</a>
+                      </div>                         
+                </div>
+            </div>
+
+            <div class=" col-md-12 mt-3 border-0">
+                <div class="">
+                    <img class="img-fluid" src="https://themewagon.github.io/ultras/images/collection-item3.jpg" width="687px" height="320px" alt="">
+                     <div class="text-center ">                                    
+                        <a href="#" class="shop-link">Shop Collection →</a>
+                      </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+<!-- ******************************************************** -->
+
+
+<div class="container-fluid" id="Product">
+   <div class="row">
+    <div class="col-md-12 text-center mt-5">
+        <h2>Our Products</h2>
+        <p class="mt-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+    </div>
+
+      <div class="text-center mb-4 mt-5">
+    <button class="btn btn-outline-dark me-2 filter-btn active" data-filter="all">All</button>
+    <button class="btn btn-outline-dark me-2 filter-btn" data-filter="clothes">Clothes</button>
+    <button class="btn btn-outline-dark me-2 filter-btn" data-filter="sneakers">Sneakers</button>
+    <button class="btn btn-outline-dark filter-btn" data-filter="hats">Hats</button>
+  </div>
+   
+        <div class="col-md-4 text-center  mt-5">
+            <div class="card filter-item" data-category="clothes" >
+                <img src="https://themewagon.github.io/ultras/images/selling-products1.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Half sleeve T-shirt</h5>
+                  <span class="price">$40.00</span><br>
+                <div class="rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                </div>  
+                <button onclick="add()" class="btn btn-dark  add-to-cart m-3" data-name="Half sleeve T-shirt" data-price="40" data-image="https://themewagon.github.io/ultras/images/selling-products1.jpg" >ADD TO CARD</button> 
+             </div>
+           </div>
+       </div>
+        <div class="col-md-4 text-center mt-5">
+            <div class="card filter-item" data-category="clothes" >
+                <img src="https://themewagon.github.io/ultras/images/selling-products2.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Stylish Grey T-shirt</h5>
+                    <span class="price">$40.00</span>
+                     <div class="rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                </div>  
+                <button onclick="add()" class="btn btn-dark add-to-cart m-3" data-name="Stylish Grey T-shirt" data-price="40" data-image="https://themewagon.github.io/ultras/images/selling-products2.jpg">ADD TO CARD</button> 
+             </div>
+           </div>
+       </div>
+        <div class="col-md-4 text-center mt-5">
+            <div class="card filter-item" data-category="clothes" >           
+                <img src="https://themewagon.github.io/ultras/images/selling-products3.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Silk White Shirt</h5>
+                    <span class="price">$40.00</span>
+                     <div class="rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                </div>  
+                <button onclick="add()" class="btn btn-dark m-3 add-to-cart" data-name="Silk White Shirt" data-price="40" data-image="https://themewagon.github.io/ultras/images/selling-products3.jpg">ADD TO CARD</button> 
+             </div>
+           </div>
+       </div>
+        <div class="col-md-4 text-center mt-5">
+            <div class="card filter-item" data-category="clothes" >
+                <img src="https://themewagon.github.io/ultras/images/selling-products4.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Grunge Hoodie</h5>
+                    <span class="price">$40.00</span>
+                     <div class="rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                </div>  
+            <button onclick="add()" class="btn btn-dark m-3 add-to-cart" data-name="Grunge Hoodie" data-price="40" data-image="https://themewagon.github.io/ultras/images/selling-products4.jpg">ADD TO CARD</button> 
+
+
+             </div>
+           </div>
+       </div>
+        <div class="col-md-4 text-center mt-5">
+            <div class="card filter-item" data-category="clothes" >
+                <img src="https://themewagon.github.io/ultras/images/selling-products5.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Full sleeve Jeans jacket</h5>
+                    <span class="price">$40.00</span>
+                     <div class="rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                </div>  
+            <button onclick="add()" class="btn btn-dark m-3 add-to-cart" data-name="Full Sleeve Jeans jacket" data-price="40" data-image="https://themewagon.github.io/ultras/images/selling-products5.jpg">ADD TO CARD</button> 
+
+             </div>
+           </div>
+       </div>
+        <div class="col-md-4 text-center mt-5">
+            <div class="card filter-item" data-category="clothes" >
+                <img src="https://themewagon.github.io/ultras/images/selling-products7.jpg" class="card-img-top " alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Long Sleeve T-shirt</h5>
+                    <span class="price">$40.00</span>
+                     <div class="rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                </div>  
+              <button onclick="add()" class="btn btn-dark m-3 add-to-cart" data-name="Long Sleeve T-shirt" data-price="40" data-image="https://themewagon.github.io/ultras/images/selling-products7.jpg">ADD TO CARD</button> 
+
+             </div>
+           </div>
+       </div>
+        <div class="col-md-4 text-center mt-5">
+            <div class="card filter-item" data-category="sneakers" >
+                <img src="https://themewagon.github.io/ultras/images/selling-products13.jpg" class="card-img-top " alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Orange white Nike</h5>
+                    <span class="price">$40.00</span>
+                     <div class="rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                </div>  
+              <button onclick="add()" class="btn btn-dark m-3 add-to-cart" data-name="Orange white Nike" data-price="40" data-image="https://themewagon.github.io/ultras/images/selling-products13.jpg">ADD TO CARD</button> 
+
+             </div>
+           </div>
+       </div>
+       <div class="col-md-4 text-center mt-5">
+            <div class="card filter-item" data-category="sneakers" >
+                <img src="https://themewagon.github.io/ultras/images/selling-products16.jpg" class="card-img-top " alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Nike Brand Shoe</h5>
+                    <span class="price">$40.00</span>
+                     <div class="rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                </div>  
+           <button onclick="add()" class="btn btn-dark m-3 add-to-cart" data-name="Nike Brand Shoes" data-price="40" data-image="https://themewagon.github.io/ultras/images/selling-products16.jpg">ADD TO CARD</button> 
+
+             </div>
+           </div>
+       </div>
+        <div class="col-md-4 text-center mt-5">
+            <div class="card filter-item" data-category="sneakers" >
+                <img src="https://themewagon.github.io/ultras/images/selling-products14.jpg" class="card-img-top " alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Running Shoes</h5>
+                    <span class="price">$40.00</span>
+                     <div class="rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                </div>  
+             <button onclick="add()" class="btn btn-dark m-3 add-to-cart" data-name="Running Shoes" data-price="40" data-image="https://themewagon.github.io/ultras/images/selling-products14.jpg">ADD TO CARD</button> 
+
+             </div>
+           </div>
+       </div>
+        <div class="col-md-4 text-center mt-5">
+            <div class="card filter-item" data-category="hats" >
+                <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQRq6PDxU7zspfcSNF6QiHhF51GYYTBYn0rB9obgZMDLbWMI22w8nNtDOSGMwE1osT992IaxG4kltkpWQN_IROoGecSIu8Pal6KBHiZmKXnTm63vn_QRiD-ag" class="card-img-top " alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Neymar JR Hats</h5>
+                    <span class="price">$40.00</span>
+                     <div class="rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                </div>  
+              <button onclick="add()" class="btn btn-dark m-3 add-to-cart" data-name="Neymar JR Hats" data-price="40" data-image="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQRq6PDxU7zspfcSNF6QiHhF51GYYTBYn0rB9obgZMDLbWMI22w8nNtDOSGMwE1osT992IaxG4kltkpWQN_IROoGecSIu8Pal6KBHiZmKXnTm63vn_QRiD-ag">ADD TO CARD</button> 
+
+             </div>
+           </div>
+       </div>
+         <div class="col-md-4 text-center mt-5">
+            <div class="card filter-item" data-category="hats" >
+                <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRspLGCuo4aeUhEm_eADrkuApW5QFfaiRPvc2eXfjSYU2U-18TtQH7A74p_KOyGVgunrXiRO8kEuYs7t_HYPXU4yClF4sRNab6ucaycK5fEMm2XjeTr24q0" class="card-img-top  " alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Neymar JR Hats</h5>
+                    <span class="price">$40.00</span>
+                     <div class="rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                </div>  
+          <button onclick="add()" class="btn btn-dark m-3 add-to-cart" data-name="Neymar JR Hats" data-price="40" data-image="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRspLGCuo4aeUhEm_eADrkuApW5QFfaiRPvc2eXfjSYU2U-18TtQH7A74p_KOyGVgunrXiRO8kEuYs7t_HYPXU4yClF4sRNab6ucaycK5fEMm2XjeTr24q0">ADD TO CARD</button> 
+
+             </div>
+           </div>
+       </div>
+               
+           </div>
+       </div>
+       </div>
+
+</div>
+
+<div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Your Cart</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <ul class="list-group" id="cart-items"></ul>
+      </div>
+      <div class="modal-footer">
+        <strong>Total: $<span id="cart-total">0</span></strong>
+        <button class="btn btn-success">Checkout</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+       <!-- ********************************************* -->
+
+<div class="container-fluid" id="Contact">
+  <div class="row">
+    <div class="col-12 text-center mt-5">
+      <div>
+        <h1>Contact Us</h1>
+      </div>
+    </div>
+
+    <div>
+      <div class="contact-form mt-5">
+    <form method="post">
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required />
+      </div>
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" required />
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required></textarea>
+      </div>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+    </div>
+
+  </div>
+
+</div>       
+
+    
+     
+<script>
+  const filterButtons = document.querySelectorAll('.filter-btn');
+  const items = document.querySelectorAll('.filter-item');
+
+  filterButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const filter = btn.getAttribute('data-filter');
+
+      // Set active class on clicked button
+      filterButtons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      // Filter items
+      items.forEach(item => {
+        const category = item.getAttribute('data-category');
+
+        if (filter === 'all' || filter === category) {
+          item.classList.remove('d-none');
+        } else {
+          item.classList.add('d-none');
+        }
+      });
+    });
+  });
+
+
+
+//  ************************************
+const cart = [];
+  const cartItemsEl = document.getElementById('cart-items');
+  const cartCountEl = document.getElementById('cart-count');
+  const cartTotalEl = document.getElementById('cart-total');
+
+  document.querySelectorAll('.add-to-cart').forEach(button => {
+    button.addEventListener('click', () => {
+      const name = button.dataset.name;
+      const price = parseFloat(button.dataset.price);
+          const image = button.dataset.image;
+
+      const existing = cart.find(item => item.name === name);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ name, price, image, qty: 1 });
+        
+      }
+
+      updateCart();
+    });
+  });
+
+  function updateCart() {
+    cartItemsEl.innerHTML = '';
+    let total = 0;
+    let count = 0;
+
+    cart.forEach((item, index) => {
+      total += item.price * item.qty;
+      count += item.qty;
+
+      const li = document.createElement('li');
+      li.className = 'list-group-item d-flex justify-content-between align-items-center';
+      li.innerHTML = `
+       <div class="d-flex align-items-center">
+        <img src="${item.image}" width="60" height="40" class="me-3 rounded" style="object-fit: cover;">
+        <div>
+          <div><strong>${item.name}</strong></div>
+          <div>Qty: ${item.qty} × $${item.price} = <strong>$${item.price * item.qty}</strong></div>
+        </div>
+      </div>
+      <button class="btn btn-sm btn-danger" onclick="removeItem(${index})">Remove</button>
+    `;
+      cartItemsEl.appendChild(li);
+    });
+
+    cartTotalEl.textContent = total.toFixed(2);
+    cartCountEl.textContent = count;
+  }
+
+  function removeItem(index) {
+    cart.splice(index, 1);
+    updateCart();
+  }
+
+  // **************************************
+
+  const add=()=>{
+    alert("added")
+    
+  }
+
+
+  
+    
+</script>
+</script>
+</body>
+</html>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+  </body>
+</html>
